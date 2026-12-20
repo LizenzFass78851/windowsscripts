@@ -21,6 +21,7 @@
     </Product>
   </Add>
   <RemoveMSI />
+  <Remove All="TRUE" />
   <Updates Enabled="TRUE" Channel="PerpetualVL2024" />
   <Display Level="Full" AcceptEULA="TRUE"/>
   <!-- <Property Name="AUTOACTIVATE" Value="1" /> -->
